@@ -72,6 +72,8 @@ The main physical components of this layout are:
 <img width="1920" height="1080" alt="Screenshot 2026-12-01 131205" src="https://github.com/user-attachments/assets/72322cc7-dfd9-4fcb-aab9-1875621ab83e" />
 <img width="1920" height="1080" alt="Screenshot 2026-11-30 083215" src="https://github.com/user-attachments/assets/2cacb970-1736-4e6e-83fd-720b0278b605" />
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/0e78b572-4857-4647-b93c-c59906838cd3" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/dcce1031-deed-4ba5-bd52-114632bae630" />
 
 
 ## Conclusions
